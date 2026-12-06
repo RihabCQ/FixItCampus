@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand & Core Palette -->
+    <color name="primary_blue">#2463A6</color>
+    <color name="dark_blue">#174B7A</color>
+    <color name="primary_blue_light">#E8F1FB</color>
+    <color name="background_light">#F5F7FB</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_main">#172B4D</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="border_color">#E2E8F0</color>
+
+    <!-- Status Colors -->
+    <color name="status_nouveau">#2463A6</color>
+    <color name="status_nouveau_bg">#E8F1FB</color>
+
+    <color name="status_affecte">#7C3AED</color>
+    <color name="status_affecte_bg">#F3E8FF</color>
+
+    <color name="status_en_cours">#EA580C</color>
+    <color name="status_en_cours_bg">#FFF3E6</color>
+
+    <color name="status_resolu">#22C55E</color>
+    <color name="status_resolu_bg">#DCFCE7</color>
+
+    <color name="status_cloture">#166534</color>
+    <color name="status_cloture_bg">#D1FAE5</color>
+
+    <color name="status_rejete">#DC2626</color>
+    <color name="status_rejete_bg">#FEE2E2</color>
+
+    <color name="status_rouvert">#E04F16</color>
+    <color name="status_rouvert_bg">#FFEDD5</color>
+
+    <!-- Priority Colors -->
+    <color name="priority_faible">#64748B</color>
+    <color name="priority_moyenne">#2463A6</color>
+    <color name="priority_haute">#EA580C</color>
+    <color name="priority_urgente">#DC2626</color>
+    <color name="priority_urgente_bg">#FEE2E2</color>
+
+    <!-- Notification & Role Accents -->
+    <color name="unread_dot">#2463A6</color>
+    <color name="unread_card_bg">#F0F6FF</color>
+</resources>

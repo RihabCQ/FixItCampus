@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FixIt Campus</string>
+    <string name="app_tagline">Signalement et maintenance du campus</string>
+
+    <!-- Auth -->
+    <string name="login_title">Connexion</string>
+    <string name="login_subtitle">Connectez-vous à votre espace FixIt Campus</string>
+    <string name="email_hint">Adresse e-mail</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="no_account">Pas encore de compte ? S\'inscrire</string>
+
+    <string name="register_title">Créer un compte</string>
+    <string name="register_subtitle">Rejoignez FixIt Campus en tant qu\'étudiant ou membre</string>
+    <string name="fullname_hint">Nom complet</string>
+    <string name="phone_hint">Téléphone</string>
+    <string name="confirm_password_hint">Confirmer le mot de passe</string>
+    <string name="register_button">S\'inscrire</string>
+    <string name="already_account">Déjà un compte ? Se connecter</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_my_reports">Signalements</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_tasks">Mes tâches</string>
+    <string name="nav_dashboard">Tableau</string>
+    <string name="nav_reports">Signalements</string>
+    <string name="nav_users">Utilisateurs</string>
+
+    <!-- Home & Reports -->
+    <string name="search_hint">Rechercher un signalement, bâtiment, salle...</string>
+    <string name="new_report_title">Nouveau signalement</string>
+    <string name="report_detail_title">Détails du signalement</string>
+    <string name="my_reports_title">Mes signalements</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="profile_title">Mon profil</string>
+
+    <!-- Technician -->
+    <string name="tech_tasks_title">Mes tâches assignées</string>
+    <string name="intervention_title">Intervention technique</string>
+
+    <!-- Admin -->
+    <string name="admin_dashboard_title">Tableau de bord</string>
+    <string name="manage_reports_title">Gestion des signalements</string>
+    <string name="manage_users_title">Gestion des utilisateurs</string>
+    <string name="manage_categories_title">Catégories &amp; Lieux</string>
+</resources>
